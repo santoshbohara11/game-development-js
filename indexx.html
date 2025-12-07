@@ -1,0 +1,36 @@
+<html>
+    <head>
+        <title>document</title>
+        <style>
+            #box{
+                background-color: blue;
+                width: 150px;
+                height: 120px;
+                cursor: pointer;
+            }
+        </style>
+    </head>
+    <body>
+        <div id = "box"></div>
+    </body>
+
+    <script>
+          const box =document.getElementById("box")
+          box.style.backgroundColor = "grey"
+          box.addEventListener("mouseenter",function(){
+            box.style.backgroundColor= "green";
+          })
+          box.addEventListener("mouseleave",function(){
+            box.style.backgroundColor = "blue";
+          })
+
+          box.addEventListener("mousedown",function(){
+            box.style.width = "180px";
+            box.style.backgroundColor= "black"
+          })
+          box.addEventListener("mouseup",function(){
+            box.style.width= "130px"
+            box.style.backgroundcolor = "red";
+          })
+    </script>
+</html>
